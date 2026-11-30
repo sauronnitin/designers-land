@@ -44,14 +44,14 @@
   "San Francisco",
   "design"
  ],
- "latestPostAt": "2026-11-27T17:00:01.000Z",
+ "latestPostAt": "2026-11-30T19:58:30.000Z",
  "likes": 61,
  "location": "San Francisco, CA",
  "name": "Nitin Sauran",
- "postCount": 121,
+ "postCount": 130,
  "profileUrl": "https://x.com/nitin_sauran",
  "schema": 1,
- "speech": "the rules i keep enforcing: slow…",
+ "speech": "it reacts to you.",
  "topPosts": [
   {
    "date": "2026-10-13T16:05:00.000Z",
@@ -131,7 +131,7 @@
   }
  ],
  "userId": "49531792",
- "version": "b33423c39e2d",
+ "version": "bb3fffbe66b3",
  "website": "https://www.nitinsauran.com",
  "websiteLabel": "nitinsauran.com"
 }
