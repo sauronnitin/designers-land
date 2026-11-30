@@ -11,7 +11,7 @@
   "#cbbcb1"
  ],
  "bannerSrc": "./data/banner.jpg",
- "bio": "Product Designer · Music enthusiast\nhttps://t.co/yPfdoe6TfD\nhttps://t.co/syGE1XiX78",
+ "bio": "Product Designer · Music enthusiast\nhttps://t.co/kMZamhhJzz\nhttps://t.co/syGE1XiX78",
  "discipline": "Product Designer",
  "feel": {
   "mediaStyle": "halftone ink portrait in two inks; video stills",
@@ -31,7 +31,7 @@
   "shapeLanguage": "hand-drawn ink lines",
   "texture": "halftone two inks"
  },
- "followers": 40,
+ "followers": 41,
  "following": 97,
  "handle": "nitin_sauran",
  "joined": "2009-06-22T04:07:44.000Z",
@@ -45,10 +45,10 @@
   "design"
  ],
  "latestPostAt": "2026-11-27T17:00:01.000Z",
- "likes": 60,
+ "likes": 61,
  "location": "San Francisco, CA",
  "name": "Nitin Sauran",
- "postCount": 113,
+ "postCount": 121,
  "profileUrl": "https://x.com/nitin_sauran",
  "schema": 1,
  "speech": "the rules i keep enforcing: slow…",
@@ -92,7 +92,7 @@
   {
    "date": "2026-10-14T21:57:29.000Z",
    "id": "2110490199428067388",
-   "kind": "post",
+   "kind": "reply",
    "likes": 5,
    "replies": 1,
    "reposts": 0,
@@ -131,7 +131,7 @@
   }
  ],
  "userId": "49531792",
- "version": "70d27bd1b33a",
+ "version": "b33423c39e2d",
  "website": "https://www.nitinsauran.com",
  "websiteLabel": "nitinsauran.com"
 }
