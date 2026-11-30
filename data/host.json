@@ -45,10 +45,10 @@
   "design"
  ],
  "latestPostAt": "2026-11-27T17:00:01.000Z",
- "likes": 58,
+ "likes": 60,
  "location": "San Francisco, CA",
  "name": "Nitin Sauran",
- "postCount": 112,
+ "postCount": 113,
  "profileUrl": "https://x.com/nitin_sauran",
  "schema": 1,
  "speech": "the rules i keep enforcing: slow…",
@@ -92,7 +92,7 @@
   {
    "date": "2026-10-14T21:57:29.000Z",
    "id": "2110490199428067388",
-   "kind": "reply",
+   "kind": "post",
    "likes": 5,
    "replies": 1,
    "reposts": 0,
@@ -131,7 +131,7 @@
   }
  ],
  "userId": "49531792",
- "version": "2ddf48034d3d",
+ "version": "70d27bd1b33a",
  "website": "https://www.nitinsauran.com",
  "websiteLabel": "nitinsauran.com"
 }
